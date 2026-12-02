@@ -1,6 +1,6 @@
 # Readme
 
-Last updated 09/03/2026
+Last updated 12/2/2026
 
 ## Purpose
 
@@ -110,14 +110,6 @@ Optional props
 - @helper: helper text for input.
 - @autocomplete allows you to set an autocomplete token for text inputs
 - @inputmode: Sets inputmode attribute for text input. Using "email" will trigger email validation when used in conjunction with form wrapper.
-
-### Aria live region
-
-Creates aria live region and includes handler script
-
-``<aria-live>``
-
-No attributes, but ``hasarialive`` must be set to true on the page's front matter for this to work.
 
 ### Figure caption
 
