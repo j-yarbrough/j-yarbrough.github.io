@@ -1,2 +1,6 @@
 <link webc:scoped rel="stylesheet" href="/css/yt-embed.css">
+<script webc:type="js">
+if (!yt) throw new Error('yt-embed component is missing required prop yt');
+''
+</script>
 <video data-able-player :data-youtube-id="yt" playsinline><p>The video player failed to load for some reason but you can <a :href="yt">watch it on YouTube.</a></p></video>
