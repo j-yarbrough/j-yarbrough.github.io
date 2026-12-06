@@ -126,7 +126,7 @@ var listItemMarkup = [
   ':</strong> ',
   '</li>'];
 for (cert of value.cert) {
-  output += `<h3><a href="${cert.url}">${cert.name}</a></h3>`;
+  output += `<h4><a href="${cert.url}">${cert.name}</a></h4>`;
   if (cert.issued) {
     output+= `<ul>`;
     output += `${listItemMarkup[0]}Issued${listItemMarkup[1]}${cert.issued}${listItemMarkup[2]}`;
