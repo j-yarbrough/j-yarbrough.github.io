@@ -14,6 +14,7 @@ More information on Justin’s work and volunteer experience can be found on [Ju
 <div webc:nokeep slot="tablist">
 <tab-btn @index="1" @label="Work"></tab-btn>
 <tab-btn @index="2" @label="Volunteering"></tab-btn>
+<tab-btn @index="3" @label="Certifications"></tab-btn>
 </div>
 <tab-panel @index="1" @label="Work">
 <jy-acc @level="3" @label="PNC">
@@ -114,6 +115,32 @@ While I stepped down from my role when I left employment with MCCCD, I set the f
 
 As an employee representative within MCCCD's staff representation I represented Rio Salado College employees in both the college and district's  shared governance models, advocating for employees within Rio. As a representative, I served on the staff policy committee, responsible for developing employee policies. As part of this work, I co-chaired a group tasked with developing an anti-bullying policy for the district.
 </template>
+</jy-acc>
+</tab-panel>
+<tab-panel @index="3" @label="Certifications">
+<jy-acc webc:for="(key, value) in pages.certs" :@label="value.issuer" @level="2">
+<script webc:type="js">
+var output = '';
+var listItemMarkup = [
+  '<li><strong>',
+  ':</strong> ',
+  '</li>'];
+for (cert of value.cert) {
+  output += `<h3><a href="${cert.url}">${cert.name}</a></h3>`;
+  if (cert.issued) {
+    output+= `<ul>`;
+    output += `${listItemMarkup[0]}Issued${listItemMarkup[1]}${cert.issued}${listItemMarkup[2]}`;
+    if (cert.renewed) {
+      output += `${listItemMarkup[0]}Renewed${listItemMarkup[1]}${cert.renewed}${listItemMarkup[2]}`;
+    }
+    if (cert.expires) {
+      output += `${listItemMarkup[0]}Expires${listItemMarkup[1]}${cert.expires}${listItemMarkup[2]}`;
+    }
+    output += `</ul>`;
+  }
+}
+output
+</script>
 </jy-acc>
 </tab-panel>
 </tab-interface>
