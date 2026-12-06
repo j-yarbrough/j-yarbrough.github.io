@@ -118,7 +118,7 @@ As an employee representative within MCCCD's staff representation I represented 
 </jy-acc>
 </tab-panel>
 <tab-panel @index="3" @label="Certifications">
-<jy-acc webc:for="(key, value) in pages.certs" :@label="value.issuer" @level="2">
+<jy-acc webc:for="(key, value) in pages.certs" :@label="value.issuer" @level="3">
 <script webc:type="js">
 var output = '';
 var listItemMarkup = [
