@@ -4,7 +4,7 @@ layout: layouts/base.webc
 hasVideo: true
 eleventyNavigation:
   key: Portfolio
-  order: 4
+  order: 2
 ---
 <template webc:type="11ty" 11ty:type="md">
 
