@@ -1,0 +1,9 @@
+---
+title: Page Not Found
+layout: layouts/base.webc
+hasVideo: true
+permalink: 404.html
+---
+<p>You now have something in common with U2 in that you still haven't found what you're looking for. Also, sorry for getting that song stuck in your head.</p>
+
+<yt-embed @yt="https://www.youtube.com/watch?v=e3-5YC_oHjE"></yt-embed>
