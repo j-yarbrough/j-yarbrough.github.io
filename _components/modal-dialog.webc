@@ -7,13 +7,13 @@ if (!label) {throw new Error('modal-dialog component is missing required prop la
 <button :commandFor="uid" command="show-modal" aria-haspopup="dialog" @text="label"></button>
 </div>
 <dialog :id="uid" :aria-labelledby="uid + '-heading'">
-<div class="dialog-header-wrapper">
+<div class="dialog-header">
 <h1 tabindex="-1" autofocus :id="uid + '-heading'" @text="if (heading) heading; else label"></h1>
 </div>
-<section aria-label="dialog scrollable" tabindex="0" class="dialog-main-wrapper">
+<div tabindex="0" class="dialog-main">
 <slot></slot>
-</section>
-<div class="dialog-footer-wrapper">
+</div>
+<div class="dialog-footer">
 <button type="button" :commandFor="uid" command="close" type="button">Close</button>
 </div>
 </dialog>

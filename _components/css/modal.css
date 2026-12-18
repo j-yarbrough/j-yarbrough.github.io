@@ -43,7 +43,7 @@
 :host h5 {
     font-size: 1.1rem;
 }
-:host .dialog-main{
+:host .dialog-main {
     box-sizing: border-box;
     padding-bottom: 4px;
     padding-top: 4px;
