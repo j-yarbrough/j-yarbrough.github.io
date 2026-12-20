@@ -9,7 +9,6 @@
     --secondary: #666666;
     --rounded-corner: 8px;
     --border-width: 1px;
-    --border-offset: calc(var(--border-width) * -1);
     --button-padding: 2px 4px;
     }
     @media(prefers-color-scheme: dark) {
