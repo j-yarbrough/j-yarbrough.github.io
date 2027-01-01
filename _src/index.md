@@ -13,7 +13,7 @@ eleventyNavigation:
 
 ## Experience
 
-Justin brings a decade of experience in digital accessibility, working in education, consulting, and currently at a large bank. Throughout his time working in the field, Justin has leveraged his strong technical knowledge, deep understanding of accessibility guidelines, and lived experience as a blind screen reader user to help others understand the importance of digital accessibility in the impact it has on people with disabilities. He primarily works with teams to help ensure digital properties are build with accessibility in mind from the start.
+Justin brings a decade of experience in digital accessibility, working in education, consulting and finance. Throughout his time working in the field, Justin has leveraged his strong technical knowledge, deep understanding of accessibility guidelines, and lived experience as a blind screen reader user to help others understand the importance of digital accessibility in the impact it has on people with disabilities. He primarily works with teams to help ensure digital properties are build with accessibility in mind from the start.
 
 Justin also volunteers his time to causes that further accessibility, including [Knowbility](https://knowbility.org/)'s annual [Accessibility Internet Rally](https://knowbility.org/programs/air).
 
